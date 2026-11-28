@@ -472,12 +472,12 @@
       "kind": "chat",
       "url": "https://zurelay.com/models/claude-fable-5-1",
       "context_window": 1000000,
-      "saving_percent": 65,
+      "saving_percent": 64,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 3.5,
-        "output_per_1m": 17.5,
-        "cached_input_per_1m": 0.0875
+        "input_per_1m": 3.6,
+        "output_per_1m": 18,
+        "cached_input_per_1m": 0.09
       },
       "reference_price": {
         "input_per_1m": 10,

@@ -2,7 +2,7 @@
 
 Live API prices for 106 AI models, from Claude, GPT and Gemini to DeepSeek, Qwen, Nano Banana and Seedance, with each lab's list price beside the price on [Zurelay](https://zurelay.com). Updated every day, as JSON and CSV, with a dated snapshot so the history builds up.
 
-Last updated: **2026-11-27**
+Last updated: **2026-11-28**
 
 - [`data/prices.json`](data/prices.json): every model, with `price`, `reference_price` and `saving_percent`
 - [`data/prices.csv`](data/prices.csv): the same, one row per model, for spreadsheets
@@ -73,8 +73,8 @@ Per 1M input / output tokens, cheapest output first. List price is the lab's own
 | [GPT-6 Astra](https://zurelay.com/models/gpt-6-astra) | OpenAI | $10.00 / $50.00 | $2.50 / $12.50 | 75% |
 | [Claude Fable 5.2](https://zurelay.com/models/claude-fable-5-2) | Anthropic | $8.00 / $40.00 | $3.20 / $16.00 | 60% |
 | [Kimi K3.1 Pro Highspeed](https://zurelay.com/models/kimi-k3.1-pro-highspeed) | Moonshot AI | $4.00 / $20.00 | $3.30 / $16.50 | 18% |
-| [Claude Fable 5.1](https://zurelay.com/models/claude-fable-5-1) | Anthropic | $10.00 / $50.00 | $3.50 / $17.50 | 65% |
 | [Claude Fable 5](https://zurelay.com/models/claude-fable-5) | Anthropic | $10.00 / $50.00 | $3.50 / $17.50 | 65% |
+| [Claude Fable 5.1](https://zurelay.com/models/claude-fable-5-1) | Anthropic | $10.00 / $50.00 | $3.60 / $18.00 | 64% |
 
 ## Image models
 
