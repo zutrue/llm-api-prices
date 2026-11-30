@@ -1303,6 +1303,26 @@
       }
     },
     {
+      "id": "seedance-2.5-flash",
+      "name": "Seedance 2.5 Flash",
+      "lab": "ByteDance",
+      "kind": "video",
+      "url": "https://zurelay.com/models/seedance-2.5-flash",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.097,
+        "per_second_by_resolution": {
+          "480p": 0.097,
+          "720p": 0.199
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
+      }
+    },
+    {
       "id": "seedance-2.5",
       "name": "Seedance 2.5",
       "lab": "ByteDance",
@@ -1325,26 +1345,6 @@
           "720p": 0.4622,
           "1080p": 1.137
         }
-      }
-    },
-    {
-      "id": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "lab": "ByteDance",
-      "kind": "video",
-      "url": "https://zurelay.com/models/seedance-2.5-flash",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.097,
-        "per_second_by_resolution": {
-          "480p": 0.097,
-          "720p": 0.199
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
       }
     },
     {
@@ -1490,6 +1490,30 @@
       }
     },
     {
+      "id": "kling-3.0",
+      "name": "Kling 3.0",
+      "lab": "Kuaishou",
+      "kind": "video",
+      "url": "https://zurelay.com/models/kling-3.0",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.125,
+        "per_second_by_resolution": {
+          "720p": 0.185,
+          "1080p": 0.235
+        },
+        "silent_per_second_by_resolution": {
+          "720p": 0.125,
+          "1080p": 0.18
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
+      }
+    },
+    {
       "id": "gemini-omni-flash",
       "name": "Gemini Omni Flash",
       "lab": "Google",
@@ -1513,30 +1537,6 @@
           "1080p": 0.152,
           "4k": 0.304
         }
-      }
-    },
-    {
-      "id": "kling-3.0",
-      "name": "Kling 3.0",
-      "lab": "Kuaishou",
-      "kind": "video",
-      "url": "https://zurelay.com/models/kling-3.0",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.125,
-        "per_second_by_resolution": {
-          "720p": 0.185,
-          "1080p": 0.235
-        },
-        "silent_per_second_by_resolution": {
-          "720p": 0.125,
-          "1080p": 0.18
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
       }
     },
     {
@@ -1586,25 +1586,6 @@
       }
     },
     {
-      "id": "muse-video",
-      "name": "Muse Video",
-      "lab": "Meta",
-      "kind": "video",
-      "url": "https://zurelay.com/models/muse-video",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.02,
-        "per_second_by_resolution": {
-          "720p": 0.02
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
-      }
-    },
-    {
       "id": "grok-imagine-video-1.5",
       "name": "Grok Imagine Video 1.5",
       "lab": "xAI",
@@ -1625,6 +1606,25 @@
           "480p": 0.08,
           "720p": 0.14
         }
+      }
+    },
+    {
+      "id": "muse-video",
+      "name": "Muse Video",
+      "lab": "Meta",
+      "kind": "video",
+      "url": "https://zurelay.com/models/muse-video",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.02,
+        "per_second_by_resolution": {
+          "720p": 0.02
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
       }
     },
     {
@@ -1781,6 +1781,25 @@
           "768p": 0.08,
           "2k": 0.13
         }
+      }
+    },
+    {
+      "id": "magi-2",
+      "name": "MAGI-2",
+      "lab": "Sand AI",
+      "kind": "video",
+      "url": "https://zurelay.com/models/magi-2",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.1,
+        "per_second_by_resolution": {
+          "1080p": 0.1
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
       }
     },
     {
