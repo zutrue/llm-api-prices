@@ -998,6 +998,25 @@
       }
     },
     {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "lab": "MiniMax",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/minimax-m4",
+      "context_window": 1000000,
+      "saving_percent": 37,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.5,
+        "output_per_1m": 1.95,
+        "cached_input_per_1m": 0.035
+      },
+      "reference_price": {
+        "input_per_1m": 0.8,
+        "output_per_1m": 3.1
+      }
+    },
+    {
       "id": "qwen3.8-omni-flash",
       "name": "Qwen 3.8 Omni Flash",
       "lab": "Alibaba",
