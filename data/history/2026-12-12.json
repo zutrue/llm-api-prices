@@ -24,6 +24,25 @@
       }
     },
     {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "lab": "OpenAI",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/gpt-6.3-astra",
+      "context_window": 1050000,
+      "saving_percent": 75,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 2,
+        "output_per_1m": 10,
+        "cached_input_per_1m": 0.1
+      },
+      "reference_price": {
+        "input_per_1m": 8,
+        "output_per_1m": 40
+      }
+    },
+    {
       "id": "gpt-6.2-astra",
       "name": "GPT-6.2 Astra",
       "lab": "OpenAI",
@@ -1045,25 +1064,6 @@
       }
     },
     {
-      "id": "minimax-m3.1-flash",
-      "name": "MiniMax M3.1 Flash",
-      "lab": "MiniMax",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/minimax-m3.1-flash",
-      "context_window": 1000000,
-      "saving_percent": 60,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.06,
-        "output_per_1m": 0.24,
-        "cached_input_per_1m": 0.006
-      },
-      "reference_price": {
-        "input_per_1m": 0.15,
-        "output_per_1m": 0.6
-      }
-    },
-    {
       "id": "qwen3.8-omni-flash",
       "name": "Qwen 3.8 Omni Flash",
       "lab": "Alibaba",
@@ -1080,6 +1080,25 @@
       "reference_price": {
         "input_per_1m": 0.15,
         "output_per_1m": 0.47
+      }
+    },
+    {
+      "id": "minimax-m3.1-flash",
+      "name": "MiniMax M3.1 Flash",
+      "lab": "MiniMax",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/minimax-m3.1-flash",
+      "context_window": 1000000,
+      "saving_percent": 60,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.06,
+        "output_per_1m": 0.24,
+        "cached_input_per_1m": 0.006
+      },
+      "reference_price": {
+        "input_per_1m": 0.15,
+        "output_per_1m": 0.6
       }
     },
     {
@@ -1350,6 +1369,26 @@
       }
     },
     {
+      "id": "seedance-2.5-flash",
+      "name": "Seedance 2.5 Flash",
+      "lab": "ByteDance",
+      "kind": "video",
+      "url": "https://zurelay.com/models/seedance-2.5-flash",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.097,
+        "per_second_by_resolution": {
+          "480p": 0.097,
+          "720p": 0.199
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
+      }
+    },
+    {
       "id": "seedance-2.5",
       "name": "Seedance 2.5",
       "lab": "ByteDance",
@@ -1372,26 +1411,6 @@
           "720p": 0.4622,
           "1080p": 1.137
         }
-      }
-    },
-    {
-      "id": "seedance-2.5-flash",
-      "name": "Seedance 2.5 Flash",
-      "lab": "ByteDance",
-      "kind": "video",
-      "url": "https://zurelay.com/models/seedance-2.5-flash",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.097,
-        "per_second_by_resolution": {
-          "480p": 0.097,
-          "720p": 0.199
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
       }
     },
     {
@@ -1587,27 +1606,6 @@
       }
     },
     {
-      "id": "wan-3.0",
-      "name": "Wan 3.0",
-      "lab": "Alibaba",
-      "kind": "video",
-      "url": "https://zurelay.com/models/wan-3.0",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.039,
-        "per_second_by_resolution": {
-          "480p": 0.039,
-          "720p": 0.079,
-          "1080p": 0.158
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
-      }
-    },
-    {
       "id": "wan-3.0-prime",
       "name": "Wan 3.0 Prime",
       "lab": "Alibaba",
@@ -1633,26 +1631,24 @@
       }
     },
     {
-      "id": "grok-imagine-video-1.5",
-      "name": "Grok Imagine Video 1.5",
-      "lab": "xAI",
+      "id": "wan-3.0",
+      "name": "Wan 3.0",
+      "lab": "Alibaba",
       "kind": "video",
-      "url": "https://zurelay.com/models/grok-imagine-video-1.5",
+      "url": "https://zurelay.com/models/wan-3.0",
       "context_window": null,
-      "saving_percent": 11,
-      "compared_with": "xAI",
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
       "price": {
-        "per_second_from": 0.071,
+        "per_second_from": 0.039,
         "per_second_by_resolution": {
-          "480p": 0.071,
-          "720p": 0.124
+          "480p": 0.039,
+          "720p": 0.079,
+          "1080p": 0.158
         }
       },
       "reference_price": {
-        "per_second_by_resolution": {
-          "480p": 0.08,
-          "720p": 0.14
-        }
+        "per_second_by_resolution": {}
       }
     },
     {
@@ -1725,27 +1721,25 @@
       }
     },
     {
-      "id": "happyhorse-1.1",
-      "name": "HappyHorse 1.1",
-      "lab": "Alibaba",
+      "id": "grok-imagine-video-1.5",
+      "name": "Grok Imagine Video 1.5",
+      "lab": "xAI",
       "kind": "video",
-      "url": "https://zurelay.com/models/happyhorse-1.1",
+      "url": "https://zurelay.com/models/grok-imagine-video-1.5",
       "context_window": null,
-      "saving_percent": 16,
-      "compared_with": "Alibaba",
+      "saving_percent": 11,
+      "compared_with": "xAI",
       "price": {
-        "per_second_from": 0.059,
+        "per_second_from": 0.071,
         "per_second_by_resolution": {
-          "480p": 0.059,
-          "720p": 0.118,
-          "1080p": 0.157
+          "480p": 0.071,
+          "720p": 0.124
         }
       },
       "reference_price": {
         "per_second_by_resolution": {
-          "480p": 0.07,
-          "720p": 0.14,
-          "1080p": 0.18
+          "480p": 0.08,
+          "720p": 0.14
         }
       }
     },
@@ -1775,27 +1769,27 @@
       }
     },
     {
-      "id": "happywan",
-      "name": "HappyWan",
+      "id": "happyhorse-1.1",
+      "name": "HappyHorse 1.1",
       "lab": "Alibaba",
       "kind": "video",
-      "url": "https://zurelay.com/models/happywan",
+      "url": "https://zurelay.com/models/happyhorse-1.1",
       "context_window": null,
-      "saving_percent": 6,
+      "saving_percent": 16,
       "compared_with": "Alibaba",
       "price": {
-        "per_second_from": 0.047,
+        "per_second_from": 0.059,
         "per_second_by_resolution": {
-          "480p": 0.047,
-          "720p": 0.094,
-          "1080p": 0.188
+          "480p": 0.059,
+          "720p": 0.118,
+          "1080p": 0.157
         }
       },
       "reference_price": {
         "per_second_by_resolution": {
-          "480p": 0.05,
-          "720p": 0.1,
-          "1080p": 0.2
+          "480p": 0.07,
+          "720p": 0.14,
+          "1080p": 0.18
         }
       }
     },
@@ -1829,6 +1823,31 @@
           "540p": 0.045,
           "720p": 0.06,
           "1080p": 0.115
+        }
+      }
+    },
+    {
+      "id": "happywan",
+      "name": "HappyWan",
+      "lab": "Alibaba",
+      "kind": "video",
+      "url": "https://zurelay.com/models/happywan",
+      "context_window": null,
+      "saving_percent": 6,
+      "compared_with": "Alibaba",
+      "price": {
+        "per_second_from": 0.047,
+        "per_second_by_resolution": {
+          "480p": 0.047,
+          "720p": 0.094,
+          "1080p": 0.188
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {
+          "480p": 0.05,
+          "720p": 0.1,
+          "1080p": 0.2
         }
       }
     },
