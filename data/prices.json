@@ -969,25 +969,6 @@
       }
     },
     {
-      "id": "kimi-k3",
-      "name": "Kimi K3",
-      "lab": "Moonshot AI",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/kimi-k3",
-      "context_window": 1048576,
-      "saving_percent": 58,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 1.27,
-        "output_per_1m": 6.37,
-        "cached_input_per_1m": 0.127
-      },
-      "reference_price": {
-        "input_per_1m": 3,
-        "output_per_1m": 15
-      }
-    },
-    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "lab": "Alibaba",
@@ -1004,6 +985,25 @@
       "reference_price": {
         "input_per_1m": 1.5,
         "output_per_1m": 4.5
+      }
+    },
+    {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "lab": "Moonshot AI",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/kimi-k3",
+      "context_window": 1048576,
+      "saving_percent": 58,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 1.27,
+        "output_per_1m": 6.37,
+        "cached_input_per_1m": 0.127
+      },
+      "reference_price": {
+        "input_per_1m": 3,
+        "output_per_1m": 15
       }
     },
     {
@@ -1026,25 +1026,6 @@
       }
     },
     {
-      "id": "qwen3.8-flash",
-      "name": "Qwen 3.8 Flash",
-      "lab": "Alibaba",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/qwen3.8-flash",
-      "context_window": 1000000,
-      "saving_percent": 53,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.07,
-        "output_per_1m": 0.22,
-        "cached_input_per_1m": 0.007
-      },
-      "reference_price": {
-        "input_per_1m": 0.15,
-        "output_per_1m": 0.47
-      }
-    },
-    {
       "id": "minimax-m4",
       "name": "MiniMax M4",
       "lab": "MiniMax",
@@ -1064,17 +1045,17 @@
       }
     },
     {
-      "id": "qwen3.8-omni-flash",
-      "name": "Qwen 3.8 Omni Flash",
+      "id": "qwen3.8-flash",
+      "name": "Qwen 3.8 Flash",
       "lab": "Alibaba",
       "kind": "chat",
-      "url": "https://zurelay.com/models/qwen3.8-omni-flash",
+      "url": "https://zurelay.com/models/qwen3.8-flash",
       "context_window": 1000000,
-      "saving_percent": 50,
+      "saving_percent": 53,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 0.075,
-        "output_per_1m": 0.235,
+        "input_per_1m": 0.07,
+        "output_per_1m": 0.22,
         "cached_input_per_1m": 0.007
       },
       "reference_price": {
@@ -1099,6 +1080,25 @@
       "reference_price": {
         "input_per_1m": 0.15,
         "output_per_1m": 0.6
+      }
+    },
+    {
+      "id": "qwen3.8-omni-flash",
+      "name": "Qwen 3.8 Omni Flash",
+      "lab": "Alibaba",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/qwen3.8-omni-flash",
+      "context_window": 1000000,
+      "saving_percent": 50,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.075,
+        "output_per_1m": 0.235,
+        "cached_input_per_1m": 0.007
+      },
+      "reference_price": {
+        "input_per_1m": 0.15,
+        "output_per_1m": 0.47
       }
     },
     {
