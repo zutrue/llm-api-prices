@@ -11,12 +11,12 @@
       "kind": "chat",
       "url": "https://zurelay.com/models/claude-opus-5-5",
       "context_window": 1000000,
-      "saving_percent": 65,
+      "saving_percent": 60,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 1.4,
-        "output_per_1m": 7,
-        "cached_input_per_1m": 0.07
+        "input_per_1m": 1.6,
+        "output_per_1m": 8,
+        "cached_input_per_1m": 0.08
       },
       "reference_price": {
         "input_per_1m": 4,
@@ -747,16 +747,16 @@
       "kind": "chat",
       "url": "https://zurelay.com/models/gemini-4-argon",
       "context_window": 1048576,
-      "saving_percent": 60,
+      "saving_percent": 70,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 0.8,
-        "output_per_1m": 4,
-        "cached_input_per_1m": 0.04
+        "input_per_1m": 1.2,
+        "output_per_1m": 6,
+        "cached_input_per_1m": 0.06
       },
       "reference_price": {
-        "input_per_1m": 2,
-        "output_per_1m": 10
+        "input_per_1m": 4,
+        "output_per_1m": 20
       }
     },
     {
@@ -956,12 +956,12 @@
       "kind": "chat",
       "url": "https://zurelay.com/models/kimi-k3.1-pro-highspeed",
       "context_window": 1048576,
-      "saving_percent": 18,
+      "saving_percent": 7,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 3.3,
-        "output_per_1m": 16.5,
-        "cached_input_per_1m": 0.165
+        "input_per_1m": 3.6,
+        "output_per_1m": 18.6,
+        "cached_input_per_1m": 0.18
       },
       "reference_price": {
         "input_per_1m": 4,
@@ -1026,25 +1026,6 @@
       }
     },
     {
-      "id": "minimax-m4",
-      "name": "MiniMax M4",
-      "lab": "MiniMax",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/minimax-m4",
-      "context_window": 1000000,
-      "saving_percent": 37,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.5,
-        "output_per_1m": 1.95,
-        "cached_input_per_1m": 0.035
-      },
-      "reference_price": {
-        "input_per_1m": 0.8,
-        "output_per_1m": 3.1
-      }
-    },
-    {
       "id": "qwen3.8-flash",
       "name": "Qwen 3.8 Flash",
       "lab": "Alibaba",
@@ -1061,6 +1042,25 @@
       "reference_price": {
         "input_per_1m": 0.15,
         "output_per_1m": 0.47
+      }
+    },
+    {
+      "id": "minimax-m4",
+      "name": "MiniMax M4",
+      "lab": "MiniMax",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/minimax-m4",
+      "context_window": 1000000,
+      "saving_percent": 37,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.5,
+        "output_per_1m": 1.95,
+        "cached_input_per_1m": 0.035
+      },
+      "reference_price": {
+        "input_per_1m": 0.8,
+        "output_per_1m": 3.1
       }
     },
     {
@@ -1464,6 +1464,29 @@
       }
     },
     {
+      "id": "kling-4.0",
+      "name": "Kling 4.0",
+      "lab": "Kuaishou",
+      "kind": "video",
+      "url": "https://zurelay.com/models/kling-4.0",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "Kling",
+      "price": {
+        "per_second_from": 0.157,
+        "per_second_by_resolution": {
+          "720p": 0.157,
+          "1080p": 0.235
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {
+          "720p": 0.157,
+          "1080p": 0.235
+        }
+      }
+    },
+    {
       "id": "kling-4.0-flash",
       "name": "Kling 4.0 Flash",
       "lab": "Kuaishou",
@@ -1533,29 +1556,6 @@
       }
     },
     {
-      "id": "kling-4.0",
-      "name": "Kling 4.0",
-      "lab": "Kuaishou",
-      "kind": "video",
-      "url": "https://zurelay.com/models/kling-4.0",
-      "context_window": null,
-      "saving_percent": 4,
-      "compared_with": "Kling",
-      "price": {
-        "per_second_from": 0.15,
-        "per_second_by_resolution": {
-          "720p": 0.15,
-          "1080p": 0.225
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {
-          "720p": 0.157,
-          "1080p": 0.235
-        }
-      }
-    },
-    {
       "id": "gemini-omni-flash",
       "name": "Gemini Omni Flash",
       "lab": "Google",
@@ -1612,14 +1612,14 @@
       "kind": "video",
       "url": "https://zurelay.com/models/wan-3.0-prime",
       "context_window": null,
-      "saving_percent": 12,
+      "saving_percent": 0,
       "compared_with": "Alibaba",
       "price": {
-        "per_second_from": 0.06,
+        "per_second_from": 0.068,
         "per_second_by_resolution": {
-          "480p": 0.06,
-          "720p": 0.123,
-          "1080p": 0.246
+          "480p": 0.068,
+          "720p": 0.14,
+          "1080p": 0.28
         }
       },
       "reference_price": {
@@ -1652,22 +1652,43 @@
       }
     },
     {
+      "id": "veo-3.1-fast",
+      "name": "Veo 3.1 Fast",
+      "lab": "Google",
+      "kind": "video",
+      "url": "https://zurelay.com/models/veo-3.1-fast",
+      "context_window": null,
+      "saving_percent": 70,
+      "compared_with": "Google",
+      "price": {
+        "per_second_from": 0.03,
+        "per_second_by_resolution": {
+          "720p": 0.03
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {
+          "720p": 0.1
+        }
+      }
+    },
+    {
       "id": "vidu-q4-preview",
       "name": "Vidu Q4 Preview",
       "lab": "ShengShu",
       "kind": "video",
       "url": "https://zurelay.com/models/vidu-q4-preview",
       "context_window": null,
-      "saving_percent": 18,
+      "saving_percent": 0,
       "compared_with": "Vidu",
       "price": {
-        "per_second_from": 0.037,
+        "per_second_from": 0.045,
         "per_second_by_resolution": {
-          "540p": 0.037,
-          "720p": 0.078,
-          "1080p": 0.098,
-          "2k": 0.155,
-          "4k": 0.318
+          "540p": 0.045,
+          "720p": 0.095,
+          "1080p": 0.12,
+          "2k": 0.19,
+          "4k": 0.39
         }
       },
       "reference_price": {
@@ -1677,27 +1698,6 @@
           "1080p": 0.12,
           "2k": 0.19,
           "4k": 0.39
-        }
-      }
-    },
-    {
-      "id": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "lab": "Google",
-      "kind": "video",
-      "url": "https://zurelay.com/models/veo-3.1-fast",
-      "context_window": null,
-      "saving_percent": 75,
-      "compared_with": "Google",
-      "price": {
-        "per_second_from": 0.025,
-        "per_second_by_resolution": {
-          "720p": 0.025
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {
-          "720p": 0.1
         }
       }
     },
@@ -1750,14 +1750,14 @@
       "kind": "video",
       "url": "https://zurelay.com/models/vidu-q3-turbo",
       "context_window": null,
-      "saving_percent": 14,
+      "saving_percent": 3,
       "compared_with": "Vidu",
       "price": {
-        "per_second_from": 0.03,
+        "per_second_from": 0.034,
         "per_second_by_resolution": {
-          "540p": 0.03,
-          "720p": 0.047,
-          "1080p": 0.057
+          "540p": 0.034,
+          "720p": 0.051,
+          "1080p": 0.065
         }
       },
       "reference_price": {
@@ -1800,21 +1800,21 @@
       "kind": "video",
       "url": "https://zurelay.com/models/pixverse-v6",
       "context_window": null,
-      "saving_percent": 23,
+      "saving_percent": 6,
       "compared_with": "PixVerse",
       "price": {
-        "per_second_from": 0.019,
+        "per_second_from": 0.024,
         "per_second_by_resolution": {
-          "360p": 0.027,
-          "540p": 0.035,
-          "720p": 0.047,
-          "1080p": 0.09
+          "360p": 0.033,
+          "540p": 0.042,
+          "720p": 0.056,
+          "1080p": 0.107
         },
         "silent_per_second_by_resolution": {
-          "360p": 0.019,
-          "540p": 0.027,
-          "720p": 0.035,
-          "1080p": 0.07
+          "360p": 0.024,
+          "540p": 0.033,
+          "720p": 0.042,
+          "1080p": 0.084
         }
       },
       "reference_price": {
@@ -1833,14 +1833,14 @@
       "kind": "video",
       "url": "https://zurelay.com/models/happywan",
       "context_window": null,
-      "saving_percent": 6,
+      "saving_percent": 0,
       "compared_with": "Alibaba",
       "price": {
-        "per_second_from": 0.047,
+        "per_second_from": 0.05,
         "per_second_by_resolution": {
-          "480p": 0.047,
-          "720p": 0.094,
-          "1080p": 0.188
+          "480p": 0.05,
+          "720p": 0.1,
+          "1080p": 0.2
         }
       },
       "reference_price": {
@@ -1848,6 +1848,29 @@
           "480p": 0.05,
           "720p": 0.1,
           "1080p": 0.2
+        }
+      }
+    },
+    {
+      "id": "minimax-h3",
+      "name": "MiniMax H3",
+      "lab": "MiniMax",
+      "kind": "video",
+      "url": "https://zurelay.com/models/minimax-h3",
+      "context_window": null,
+      "saving_percent": 51,
+      "compared_with": "MiniMax",
+      "price": {
+        "per_second_from": 0.039,
+        "per_second_by_resolution": {
+          "768p": 0.039,
+          "2k": 0.064
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {
+          "768p": 0.08,
+          "2k": 0.13
         }
       }
     },
@@ -1873,29 +1896,6 @@
           "480p": 0.068,
           "720p": 0.14,
           "1080p": 0.28
-        }
-      }
-    },
-    {
-      "id": "minimax-h3",
-      "name": "MiniMax H3",
-      "lab": "MiniMax",
-      "kind": "video",
-      "url": "https://zurelay.com/models/minimax-h3",
-      "context_window": null,
-      "saving_percent": 51,
-      "compared_with": "MiniMax",
-      "price": {
-        "per_second_from": 0.039,
-        "per_second_by_resolution": {
-          "768p": 0.039,
-          "2k": 0.064
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {
-          "768p": 0.08,
-          "2k": 0.13
         }
       }
     },
@@ -1928,7 +1928,7 @@
       "saving_percent": 0,
       "compared_with": "list",
       "price": {
-        "per_song": 0.096
+        "per_song": 0.11
       },
       "reference_price": {}
     },
