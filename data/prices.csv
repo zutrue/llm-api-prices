@@ -18,6 +18,7 @@ gpt-6-luna,GPT-6 Luna,OpenAI,chat,0.025,0.125,0.1,0.5,,,,75,list,1050000,https:/
 grok-4.7,Grok 4.7,xAI,chat,0.7,2.1,2,6,,,,65,list,500000,https://zurelay.com/models/grok-4.7
 mimo-v2.6-pro,MiMo V2.6 Pro,Xiaomi,chat,0.28,0.56,0.435,0.87,,,,36,list,1000000,https://zurelay.com/models/mimo-v2.6-pro
 mimo-v2.6-flash,MiMo V2.6 Flash,Xiaomi,chat,0.075,0.15,0.14,0.28,,,,46,list,1000000,https://zurelay.com/models/mimo-v2.6-flash
+deepseek-v4.1-flash-1214,DeepSeek V4.1 Flash 1214,DeepSeek,chat,0.03,0.12,0.3,1.2,,,,90,list,1000000,https://zurelay.com/models/deepseek-v4.1-flash-1214
 deepseek-v4.1-flash-1017,DeepSeek V4.1 Flash 1017,DeepSeek,chat,0.03,0.12,0.3,1.2,,,,90,list,1000000,https://zurelay.com/models/deepseek-v4.1-flash-1017
 deepseek-v4.1-flash,DeepSeek V4.1 Flash,DeepSeek,chat,0.03,0.12,0.3,1.2,,,,90,list,1000000,https://zurelay.com/models/deepseek-v4.1-flash
 deepseek-v4-flash,DeepSeek V4 Flash,DeepSeek,chat,0.03,0.12,0.3,1.2,,,,90,list,1000000,https://zurelay.com/models/deepseek-v4-flash
@@ -51,8 +52,8 @@ kimi-k3.1-pro-highspeed,Kimi K3.1 Pro Highspeed,Moonshot AI,chat,3.6,18.6,4,20,,
 qwen4-max,Qwen4 Max,Alibaba,chat,0.6,1.8,1.5,4.5,,,,60,list,1000000,https://zurelay.com/models/qwen4-max
 kimi-k3,Kimi K3,Moonshot AI,chat,1.27,6.37,3,15,,,,58,list,1048576,https://zurelay.com/models/kimi-k3
 qwen3.8-max,Qwen 3.8 Max,Alibaba,chat,1.2,3.6,2,6,,,,40,list,1000000,https://zurelay.com/models/qwen3.8-max
-qwen3.8-flash,Qwen 3.8 Flash,Alibaba,chat,0.07,0.22,0.15,0.47,,,,53,list,1000000,https://zurelay.com/models/qwen3.8-flash
 minimax-m4,MiniMax M4,MiniMax,chat,0.5,1.95,0.8,3.1,,,,37,list,1000000,https://zurelay.com/models/minimax-m4
+qwen3.8-flash,Qwen 3.8 Flash,Alibaba,chat,0.07,0.22,0.15,0.47,,,,53,list,1000000,https://zurelay.com/models/qwen3.8-flash
 minimax-m3.1-flash,MiniMax M3.1 Flash,MiniMax,chat,0.06,0.24,0.15,0.6,,,,60,list,1000000,https://zurelay.com/models/minimax-m3.1-flash
 qwen3.8-omni-flash,Qwen 3.8 Omni Flash,Alibaba,chat,0.075,0.235,0.15,0.47,,,,50,list,1000000,https://zurelay.com/models/qwen3.8-omni-flash
 minimax-m3,MiniMax M3,MiniMax,chat,0.13,0.51,0.3,1.2,,,,57,list,1048576,https://zurelay.com/models/minimax-m3

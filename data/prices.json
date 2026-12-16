@@ -399,6 +399,25 @@
       }
     },
     {
+      "id": "deepseek-v4.1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "lab": "DeepSeek",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/deepseek-v4.1-flash-1214",
+      "context_window": 1000000,
+      "saving_percent": 90,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.03,
+        "output_per_1m": 0.12,
+        "cached_input_per_1m": 0.00074
+      },
+      "reference_price": {
+        "input_per_1m": 0.3,
+        "output_per_1m": 1.2
+      }
+    },
+    {
       "id": "deepseek-v4.1-flash-1017",
       "name": "DeepSeek V4.1 Flash 1017",
       "lab": "DeepSeek",
@@ -1026,25 +1045,6 @@
       }
     },
     {
-      "id": "qwen3.8-flash",
-      "name": "Qwen 3.8 Flash",
-      "lab": "Alibaba",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/qwen3.8-flash",
-      "context_window": 1000000,
-      "saving_percent": 53,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.07,
-        "output_per_1m": 0.22,
-        "cached_input_per_1m": 0.007
-      },
-      "reference_price": {
-        "input_per_1m": 0.15,
-        "output_per_1m": 0.47
-      }
-    },
-    {
       "id": "minimax-m4",
       "name": "MiniMax M4",
       "lab": "MiniMax",
@@ -1061,6 +1061,25 @@
       "reference_price": {
         "input_per_1m": 0.8,
         "output_per_1m": 3.1
+      }
+    },
+    {
+      "id": "qwen3.8-flash",
+      "name": "Qwen 3.8 Flash",
+      "lab": "Alibaba",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/qwen3.8-flash",
+      "context_window": 1000000,
+      "saving_percent": 53,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.07,
+        "output_per_1m": 0.22,
+        "cached_input_per_1m": 0.007
+      },
+      "reference_price": {
+        "input_per_1m": 0.15,
+        "output_per_1m": 0.47
       }
     },
     {
