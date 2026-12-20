@@ -94,7 +94,7 @@ minimax-h3,MiniMax H3,MiniMax,video,,,,,,,0.039,51,MiniMax,,https://zurelay.com/
 magi-2,MAGI-2,Sand AI,video,,,,,,,0.1,0,fal.ai,,https://zurelay.com/models/magi-2
 suno-v6,Suno V6,Suno,music,,,,,,,,0,list,,https://zurelay.com/models/suno-v6
 gemini-3.8-flash-tts,Gemini 3.8 Flash TTS,Google,speech,0.3,5.4,0.5,9,,,,40,list,,https://zurelay.com/models/gemini-3.8-flash-tts
-gemini-3.1-flash-tts,Gemini 3.1 Flash TTS,Google,speech,0.6,12,1,20,,,,40,list,,https://zurelay.com/models/gemini-3.1-flash-tts
+gemini-3.1-flash-tts,Gemini 3.1 Flash TTS,Google,speech,1,20,1,20,,,,0,list,,https://zurelay.com/models/gemini-3.1-flash-tts
 eleven-v4,Eleven v4,ElevenLabs,speech,,,,,,,,0,list,,https://zurelay.com/models/eleven-v4
 eleven-v4-turbo,Eleven v4 Turbo,ElevenLabs,speech,,,,,,,,0,list,,https://zurelay.com/models/eleven-v4-turbo
 eleven-v3,Eleven v3,ElevenLabs,speech,,,,,,,,0,list,,https://zurelay.com/models/eleven-v3

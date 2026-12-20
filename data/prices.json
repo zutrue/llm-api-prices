@@ -1991,12 +1991,12 @@
       "kind": "speech",
       "url": "https://zurelay.com/models/gemini-3.1-flash-tts",
       "context_window": null,
-      "saving_percent": 40,
+      "saving_percent": 0,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 0.6,
-        "output_per_1m": 12,
-        "per_minute_of_speech": 0.023
+        "input_per_1m": 1,
+        "output_per_1m": 20,
+        "per_minute_of_speech": 0.038
       },
       "reference_price": {
         "input_per_1m": 1,
