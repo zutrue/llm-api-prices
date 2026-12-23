@@ -1,8 +1,8 @@
 # LLM API prices
 
-Live API prices for 117 AI models, from Claude, GPT and Gemini to DeepSeek, Qwen, Nano Banana and Seedance, with each lab's list price beside the price on [Zurelay](https://zurelay.com). Updated every day, as JSON and CSV, with a dated snapshot so the history builds up.
+Live API prices for 119 AI models, from Claude, GPT and Gemini to DeepSeek, Qwen, Nano Banana and Seedance, with each lab's list price beside the price on [Zurelay](https://zurelay.com). Updated every day, as JSON and CSV, with a dated snapshot so the history builds up.
 
-Last updated: **2026-12-22**
+Last updated: **2026-12-23**
 
 - [`data/prices.json`](data/prices.json): every model, with `price`, `reference_price` and `saving_percent`
 - [`data/prices.csv`](data/prices.csv): the same, one row per model, for spreadsheets
@@ -29,6 +29,7 @@ Per 1M input / output tokens, cheapest output first. List price is the lab's own
 | [Claude Haiku 5.5](https://zurelay.com/models/claude-haiku-5-5) | Anthropic | $0.10 / $0.50 | $0.04 / $0.20 | 60% |
 | [Qwen 3.8 Flash](https://zurelay.com/models/qwen3.8-flash) | Alibaba | $0.15 / $0.47 | $0.07 / $0.22 | 53% |
 | [MiniMax M3.1 Flash](https://zurelay.com/models/minimax-m3.1-flash) | MiniMax | $0.15 / $0.60 | $0.06 / $0.24 | 60% |
+| [Muse Ember 1.1](https://zurelay.com/models/muse-ember-1.1) | Meta | $0.07 / $0.35 | $0.049 / $0.245 | 30% |
 | [GLM-4.7 Flash Heretic](https://zurelay.com/models/glm-4.7-flash-heretic) | Z.ai | $0.07 / $0.40 | $0.061 / $0.35 | 13% |
 | [MiniMax M2.5](https://zurelay.com/models/minimax-m2.5) | MiniMax | $0.30 / $1.20 | $0.10 / $0.39 | 68% |
 | [GPT-5.6 Luna](https://zurelay.com/models/gpt-5.6-luna) | OpenAI | $0.20 / $1.20 | $0.079 / $0.47 | 61% |
@@ -101,6 +102,7 @@ Per image, at the smallest size each model makes.
 | [GPT Image 2](https://zurelay.com/models/gpt-image-2) | OpenAI | $0.053 | $0.02 | 62% |
 | [Grok Imagine Image 2.0](https://zurelay.com/models/grok-imagine-image-2.0) | xAI | $0.06 | $0.045 | 25% |
 | [FLUX 3 Image](https://zurelay.com/models/flux-3-image) | Black Forest Labs | $0.048 | $0.04 | 17% |
+| [Muse Image 2](https://zurelay.com/models/muse-image-2) | Meta | $0.01 | $0.009 | 10% |
 | [Wan 2.7 Image](https://zurelay.com/models/wan-2.7-image) | Alibaba | $0.03 | $0.026 | 13% |
 | [Wan 2.7 Image Pro](https://zurelay.com/models/wan-2.7-image-pro) | Alibaba | $0.075 | $0.065 | 13% |
 
@@ -116,20 +118,20 @@ Per second of video. The comparison is fal.ai's price, or the lab's own where it
 | [Muse Video 2](https://zurelay.com/models/muse-video-2) | Meta | — | from $0.095/s | — |
 | [Kling 4.5 Preview](https://zurelay.com/models/kling-4.5-preview) | Kuaishou | — | from $0.06/s | — |
 | [Seedance 2.0 Fast](https://zurelay.com/models/seedance-2.0-fast) | ByteDance | $0.113/s at 480p (fal.ai) | from $0.074/s | 34% |
-| [Kling 4.0 Flash](https://zurelay.com/models/kling-4.0-flash) | Kuaishou | $0.094/s at 720p (Kling) | from $0.094/s | — |
+| [Seedance 2.0 Mini](https://zurelay.com/models/seedance-2.0-mini) | ByteDance | $0.0703/s at 480p (fal.ai) | from $0.047/s | 33% |
 | [Gemini Omni 1.2 Flash](https://zurelay.com/models/gemini-omni-1.2-flash) | Google | $0.07/s at 720p (Google) | from $0.042/s | 40% |
 | [Kling 4.0](https://zurelay.com/models/kling-4.0) | Kuaishou | $0.157/s at 720p (Kling) | from $0.157/s | — |
-| [Seedance 2.0 Mini](https://zurelay.com/models/seedance-2.0-mini) | ByteDance | $0.0703/s at 480p (fal.ai) | from $0.047/s | 33% |
+| [Kling 4.0 Flash](https://zurelay.com/models/kling-4.0-flash) | Kuaishou | $0.094/s at 720p (Kling) | from $0.094/s | — |
 | [Kling 3.0](https://zurelay.com/models/kling-3.0) | Kuaishou | — | from $0.125/s | — |
-| [Wan 3.0](https://zurelay.com/models/wan-3.0) | Alibaba | — | from $0.039/s | — |
 | [Wan 3.0 Prime](https://zurelay.com/models/wan-3.0-prime) | Alibaba | $0.068/s at 480p (Alibaba) | from $0.068/s | — |
-| [Veo 3.1 Fast](https://zurelay.com/models/veo-3.1-fast) | Google | $0.10/s at 720p (Google) | from $0.03/s | 70% |
+| [Wan 3.0](https://zurelay.com/models/wan-3.0) | Alibaba | — | from $0.039/s | — |
 | [Vidu Q4 Preview](https://zurelay.com/models/vidu-q4-preview) | ShengShu | $0.045/s at 540p (Vidu) | from $0.045/s | — |
 | [Grok Imagine Video 1.5](https://zurelay.com/models/grok-imagine-video-1.5) | xAI | $0.08/s at 480p (xAI) | from $0.071/s | 11% |
+| [Veo 3.1 Fast](https://zurelay.com/models/veo-3.1-fast) | Google | $0.10/s at 720p (Google) | from $0.03/s | 70% |
 | [HappyHorse 1.1](https://zurelay.com/models/happyhorse-1.1) | Alibaba | $0.07/s at 480p (Alibaba) | from $0.059/s | 16% |
 | [Vidu Q3 Turbo](https://zurelay.com/models/vidu-q3-turbo) | ShengShu | $0.035/s at 540p (Vidu) | from $0.034/s | 3% |
-| [HappyWan](https://zurelay.com/models/happywan) | Alibaba | $0.05/s at 480p (Alibaba) | from $0.05/s | — |
 | [PixVerse V6](https://zurelay.com/models/pixverse-v6) | PixVerse | $0.035/s at 360p (PixVerse) | from $0.024/s | 6% |
+| [HappyWan](https://zurelay.com/models/happywan) | Alibaba | $0.05/s at 480p (Alibaba) | from $0.05/s | — |
 | [HappyWan Prime](https://zurelay.com/models/happywan-prime) | Alibaba | $0.068/s at 480p (Alibaba) | from $0.064/s | 6% |
 | [MiniMax H3](https://zurelay.com/models/minimax-h3) | MiniMax | $0.08/s at 768p (MiniMax) | from $0.039/s | 51% |
 | [MAGI-2](https://zurelay.com/models/magi-2) | Sand AI | — | from $0.10/s | — |
