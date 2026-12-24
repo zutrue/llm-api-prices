@@ -1407,6 +1407,28 @@
       }
     },
     {
+      "id": "muse-image-2",
+      "name": "Muse Image 2",
+      "lab": "Meta",
+      "kind": "image",
+      "url": "https://zurelay.com/models/muse-image-2",
+      "context_window": null,
+      "saving_percent": 10,
+      "compared_with": "list",
+      "price": {
+        "per_image": 0.009,
+        "per_image_by_size": {
+          "any": 0.009
+        }
+      },
+      "reference_price": {
+        "per_image": 0.01,
+        "per_image_by_size": {
+          "any": 0.01
+        }
+      }
+    },
+    {
       "id": "flux-3-image",
       "name": "FLUX 3 Image",
       "lab": "Black Forest Labs",
@@ -1429,28 +1451,6 @@
           "1K": 0.048,
           "2K": 0.1,
           "4K": 0.607
-        }
-      }
-    },
-    {
-      "id": "muse-image-2",
-      "name": "Muse Image 2",
-      "lab": "Meta",
-      "kind": "image",
-      "url": "https://zurelay.com/models/muse-image-2",
-      "context_window": null,
-      "saving_percent": 10,
-      "compared_with": "list",
-      "price": {
-        "per_image": 0.009,
-        "per_image_by_size": {
-          "any": 0.009
-        }
-      },
-      "reference_price": {
-        "per_image": 0.01,
-        "per_image_by_size": {
-          "any": 0.01
         }
       }
     },
@@ -1550,6 +1550,25 @@
       }
     },
     {
+      "id": "muse-video-2",
+      "name": "Muse Video 2",
+      "lab": "Meta",
+      "kind": "video",
+      "url": "https://zurelay.com/models/muse-video-2",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.095,
+        "per_second_by_resolution": {
+          "720p": 0.095
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
+      }
+    },
+    {
       "id": "seedance-2.0",
       "name": "Seedance 2.0",
       "lab": "ByteDance",
@@ -1577,45 +1596,6 @@
       }
     },
     {
-      "id": "muse-video-2",
-      "name": "Muse Video 2",
-      "lab": "Meta",
-      "kind": "video",
-      "url": "https://zurelay.com/models/muse-video-2",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.095,
-        "per_second_by_resolution": {
-          "720p": 0.095
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
-      }
-    },
-    {
-      "id": "kling-4.5-preview",
-      "name": "Kling 4.5 Preview",
-      "lab": "Kuaishou",
-      "kind": "video",
-      "url": "https://zurelay.com/models/kling-4.5-preview",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
-      "price": {
-        "per_second_from": 0.06,
-        "per_second_by_resolution": {
-          "480p": 0.06,
-          "1080p": 0.225
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
-      }
-    },
-    {
       "id": "seedance-2.0-fast",
       "name": "Seedance 2.0 Fast",
       "lab": "ByteDance",
@@ -1639,26 +1619,23 @@
       }
     },
     {
-      "id": "seedance-2.0-mini",
-      "name": "Seedance 2.0 Mini",
-      "lab": "ByteDance",
+      "id": "kling-4.5-preview",
+      "name": "Kling 4.5 Preview",
+      "lab": "Kuaishou",
       "kind": "video",
-      "url": "https://zurelay.com/models/seedance-2.0-mini",
+      "url": "https://zurelay.com/models/kling-4.5-preview",
       "context_window": null,
-      "saving_percent": 33,
+      "saving_percent": 0,
       "compared_with": "fal.ai",
       "price": {
-        "per_second_from": 0.047,
+        "per_second_from": 0.06,
         "per_second_by_resolution": {
-          "480p": 0.047,
-          "720p": 0.1
+          "480p": 0.06,
+          "1080p": 0.225
         }
       },
       "reference_price": {
-        "per_second_by_resolution": {
-          "480p": 0.0703,
-          "720p": 0.1512
-        }
+        "per_second_by_resolution": {}
       }
     },
     {
@@ -1727,6 +1704,29 @@
       "reference_price": {
         "per_second_by_resolution": {
           "720p": 0.094
+        }
+      }
+    },
+    {
+      "id": "seedance-2.0-mini",
+      "name": "Seedance 2.0 Mini",
+      "lab": "ByteDance",
+      "kind": "video",
+      "url": "https://zurelay.com/models/seedance-2.0-mini",
+      "context_window": null,
+      "saving_percent": 33,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.047,
+        "per_second_by_resolution": {
+          "480p": 0.047,
+          "720p": 0.1
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {
+          "480p": 0.0703,
+          "720p": 0.1512
         }
       }
     },
@@ -1801,35 +1801,6 @@
       }
     },
     {
-      "id": "vidu-q4-preview",
-      "name": "Vidu Q4 Preview",
-      "lab": "ShengShu",
-      "kind": "video",
-      "url": "https://zurelay.com/models/vidu-q4-preview",
-      "context_window": null,
-      "saving_percent": 0,
-      "compared_with": "Vidu",
-      "price": {
-        "per_second_from": 0.045,
-        "per_second_by_resolution": {
-          "540p": 0.045,
-          "720p": 0.095,
-          "1080p": 0.12,
-          "2k": 0.19,
-          "4k": 0.39
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {
-          "540p": 0.045,
-          "720p": 0.095,
-          "1080p": 0.12,
-          "2k": 0.19,
-          "4k": 0.39
-        }
-      }
-    },
-    {
       "id": "grok-imagine-video-1.5",
       "name": "Grok Imagine Video 1.5",
       "lab": "xAI",
@@ -1870,6 +1841,35 @@
       "reference_price": {
         "per_second_by_resolution": {
           "720p": 0.1
+        }
+      }
+    },
+    {
+      "id": "vidu-q4-preview",
+      "name": "Vidu Q4 Preview",
+      "lab": "ShengShu",
+      "kind": "video",
+      "url": "https://zurelay.com/models/vidu-q4-preview",
+      "context_window": null,
+      "saving_percent": 0,
+      "compared_with": "Vidu",
+      "price": {
+        "per_second_from": 0.045,
+        "per_second_by_resolution": {
+          "540p": 0.045,
+          "720p": 0.095,
+          "1080p": 0.12,
+          "2k": 0.19,
+          "4k": 0.39
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {
+          "540p": 0.045,
+          "720p": 0.095,
+          "1080p": 0.12,
+          "2k": 0.19,
+          "4k": 0.39
         }
       }
     },
@@ -2220,6 +2220,24 @@
       },
       "reference_price": {
         "input_per_1m": 0.042,
+        "output_per_1m": 0
+      }
+    },
+    {
+      "id": "jev-1.16",
+      "name": "Jev 1.16",
+      "lab": "TypeSafe",
+      "kind": "decision",
+      "url": "https://zurelay.com/models/jev-1.16",
+      "context_window": null,
+      "saving_percent": 5,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.02,
+        "output_per_1m": 0
+      },
+      "reference_price": {
+        "input_per_1m": 0.021,
         "output_per_1m": 0
       }
     },
