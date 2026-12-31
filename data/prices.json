@@ -1866,6 +1866,37 @@
       }
     },
     {
+      "id": "kimi-k3",
+      "name": "Kimi K3",
+      "lab": "Moonshot AI",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/kimi-k3",
+      "context_window": 1048576,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "text",
+        "image-input",
+        "reasoning",
+        "tools",
+        "structured-output",
+        "automatic-caching"
+      ],
+      "saving_percent": 58,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 1.27,
+        "output_per_1m": 6.37,
+        "cached_input_per_1m": 0.127
+      },
+      "reference_price": {
+        "input_per_1m": 3,
+        "output_per_1m": 15
+      }
+    },
+    {
       "id": "qwen4-max",
       "name": "Qwen4 Max",
       "lab": "Alibaba",
@@ -1896,37 +1927,6 @@
       "reference_price": {
         "input_per_1m": 1.5,
         "output_per_1m": 4.5
-      }
-    },
-    {
-      "id": "kimi-k3",
-      "name": "Kimi K3",
-      "lab": "Moonshot AI",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/kimi-k3",
-      "context_window": 1048576,
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "text",
-        "image-input",
-        "reasoning",
-        "tools",
-        "structured-output",
-        "automatic-caching"
-      ],
-      "saving_percent": 58,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 1.27,
-        "output_per_1m": 6.37,
-        "cached_input_per_1m": 0.127
-      },
-      "reference_price": {
-        "input_per_1m": 3,
-        "output_per_1m": 15
       }
     },
     {
@@ -2781,16 +2781,18 @@
         "audio-input",
         "video-input"
       ],
-      "saving_percent": 0,
-      "compared_with": "fal.ai",
+      "saving_percent": 38,
+      "compared_with": "Meta",
       "price": {
-        "per_second_from": 0.095,
+        "per_second_from": 0.05,
         "per_second_by_resolution": {
-          "720p": 0.095
+          "720p": 0.05
         }
       },
       "reference_price": {
-        "per_second_by_resolution": {}
+        "per_second_by_resolution": {
+          "720p": 0.08
+        }
       }
     },
     {
@@ -2886,11 +2888,11 @@
       }
     },
     {
-      "id": "kling-4.0-flash",
-      "name": "Kling 4.0 Flash",
+      "id": "kling-4.0",
+      "name": "Kling 4.0",
       "lab": "Kuaishou",
       "kind": "video",
-      "url": "https://zurelay.com/models/kling-4.0-flash",
+      "url": "https://zurelay.com/models/kling-4.0",
       "context_window": null,
       "input_modalities": [
         "text",
@@ -2903,14 +2905,16 @@
       "saving_percent": 0,
       "compared_with": "Kling",
       "price": {
-        "per_second_from": 0.094,
+        "per_second_from": 0.157,
         "per_second_by_resolution": {
-          "720p": 0.094
+          "720p": 0.157,
+          "1080p": 0.235
         }
       },
       "reference_price": {
         "per_second_by_resolution": {
-          "720p": 0.094
+          "720p": 0.157,
+          "1080p": 0.235
         }
       }
     },
@@ -2946,11 +2950,11 @@
       }
     },
     {
-      "id": "kling-4.0",
-      "name": "Kling 4.0",
+      "id": "kling-4.0-flash",
+      "name": "Kling 4.0 Flash",
       "lab": "Kuaishou",
       "kind": "video",
-      "url": "https://zurelay.com/models/kling-4.0",
+      "url": "https://zurelay.com/models/kling-4.0-flash",
       "context_window": null,
       "input_modalities": [
         "text",
@@ -2963,16 +2967,14 @@
       "saving_percent": 0,
       "compared_with": "Kling",
       "price": {
-        "per_second_from": 0.157,
+        "per_second_from": 0.094,
         "per_second_by_resolution": {
-          "720p": 0.157,
-          "1080p": 0.235
+          "720p": 0.094
         }
       },
       "reference_price": {
         "per_second_by_resolution": {
-          "720p": 0.157,
-          "1080p": 0.235
+          "720p": 0.094
         }
       }
     },
@@ -3002,6 +3004,35 @@
         "silent_per_second_by_resolution": {
           "720p": 0.125,
           "1080p": 0.18
+        }
+      },
+      "reference_price": {
+        "per_second_by_resolution": {}
+      }
+    },
+    {
+      "id": "wan-3.0",
+      "name": "Wan 3.0",
+      "lab": "Alibaba",
+      "kind": "video",
+      "url": "https://zurelay.com/models/wan-3.0",
+      "context_window": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "video",
+        "image-input"
+      ],
+      "saving_percent": 0,
+      "compared_with": "fal.ai",
+      "price": {
+        "per_second_from": 0.039,
+        "per_second_by_resolution": {
+          "480p": 0.039,
+          "720p": 0.079,
+          "1080p": 0.158
         }
       },
       "reference_price": {
@@ -3042,11 +3073,11 @@
       }
     },
     {
-      "id": "wan-3.0",
-      "name": "Wan 3.0",
-      "lab": "Alibaba",
+      "id": "vidu-q4-preview",
+      "name": "Vidu Q4 Preview",
+      "lab": "ShengShu",
       "kind": "video",
-      "url": "https://zurelay.com/models/wan-3.0",
+      "url": "https://zurelay.com/models/vidu-q4-preview",
       "context_window": null,
       "input_modalities": [
         "text",
@@ -3057,45 +3088,24 @@
         "image-input"
       ],
       "saving_percent": 0,
-      "compared_with": "fal.ai",
+      "compared_with": "Vidu",
       "price": {
-        "per_second_from": 0.039,
+        "per_second_from": 0.045,
         "per_second_by_resolution": {
-          "480p": 0.039,
-          "720p": 0.079,
-          "1080p": 0.158
-        }
-      },
-      "reference_price": {
-        "per_second_by_resolution": {}
-      }
-    },
-    {
-      "id": "veo-3.1-fast",
-      "name": "Veo 3.1 Fast",
-      "lab": "Google",
-      "kind": "video",
-      "url": "https://zurelay.com/models/veo-3.1-fast",
-      "context_window": null,
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "video",
-        "image-input"
-      ],
-      "saving_percent": 70,
-      "compared_with": "Google",
-      "price": {
-        "per_second_from": 0.03,
-        "per_second_by_resolution": {
-          "720p": 0.03
+          "540p": 0.045,
+          "720p": 0.095,
+          "1080p": 0.12,
+          "2k": 0.19,
+          "4k": 0.39
         }
       },
       "reference_price": {
         "per_second_by_resolution": {
-          "720p": 0.1
+          "540p": 0.045,
+          "720p": 0.095,
+          "1080p": 0.12,
+          "2k": 0.19,
+          "4k": 0.39
         }
       }
     },
@@ -3131,11 +3141,11 @@
       }
     },
     {
-      "id": "vidu-q4-preview",
-      "name": "Vidu Q4 Preview",
-      "lab": "ShengShu",
+      "id": "veo-3.1-fast",
+      "name": "Veo 3.1 Fast",
+      "lab": "Google",
       "kind": "video",
-      "url": "https://zurelay.com/models/vidu-q4-preview",
+      "url": "https://zurelay.com/models/veo-3.1-fast",
       "context_window": null,
       "input_modalities": [
         "text",
@@ -3145,25 +3155,17 @@
         "video",
         "image-input"
       ],
-      "saving_percent": 0,
-      "compared_with": "Vidu",
+      "saving_percent": 70,
+      "compared_with": "Google",
       "price": {
-        "per_second_from": 0.045,
+        "per_second_from": 0.03,
         "per_second_by_resolution": {
-          "540p": 0.045,
-          "720p": 0.095,
-          "1080p": 0.12,
-          "2k": 0.19,
-          "4k": 0.39
+          "720p": 0.03
         }
       },
       "reference_price": {
         "per_second_by_resolution": {
-          "540p": 0.045,
-          "720p": 0.095,
-          "1080p": 0.12,
-          "2k": 0.19,
-          "4k": 0.39
+          "720p": 0.1
         }
       }
     },
@@ -3617,30 +3619,6 @@
       }
     },
     {
-      "id": "jev-1.16",
-      "name": "Jev 1.16",
-      "lab": "TypeSafe",
-      "kind": "decision",
-      "url": "https://zurelay.com/models/jev-1.16",
-      "context_window": null,
-      "input_modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "decision"
-      ],
-      "saving_percent": 0,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.041,
-        "output_per_1m": 0
-      },
-      "reference_price": {
-        "input_per_1m": 0.021,
-        "output_per_1m": 0
-      }
-    },
-    {
       "id": "jev-1.14",
       "name": "Jev 1.14",
       "lab": "TypeSafe",
@@ -3661,6 +3639,30 @@
       },
       "reference_price": {
         "input_per_1m": 0.042,
+        "output_per_1m": 0
+      }
+    },
+    {
+      "id": "jev-1.16",
+      "name": "Jev 1.16",
+      "lab": "TypeSafe",
+      "kind": "decision",
+      "url": "https://zurelay.com/models/jev-1.16",
+      "context_window": null,
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        "decision"
+      ],
+      "saving_percent": 0,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.041,
+        "output_per_1m": 0
+      },
+      "reference_price": {
+        "input_per_1m": 0.021,
         "output_per_1m": 0
       }
     },
@@ -3898,30 +3900,6 @@
       }
     },
     {
-      "id": "text-embedding-3-small",
-      "name": "Text Embedding 3 Small",
-      "lab": "OpenAI",
-      "kind": "embedding",
-      "url": "https://zurelay.com/models/text-embedding-3-small",
-      "context_window": 8192,
-      "input_modalities": [
-        "text"
-      ],
-      "capabilities": [
-        "embedding"
-      ],
-      "saving_percent": 50,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.01,
-        "output_per_1m": 0
-      },
-      "reference_price": {
-        "input_per_1m": 0.02,
-        "output_per_1m": 0
-      }
-    },
-    {
       "id": "abliterated-large-flash-v2",
       "name": "Abliterated Large Flash v2",
       "lab": "Abliteration AI",
@@ -3950,6 +3928,30 @@
       "reference_price": {
         "input_per_1m": 1,
         "output_per_1m": 2
+      }
+    },
+    {
+      "id": "text-embedding-3-small",
+      "name": "Text Embedding 3 Small",
+      "lab": "OpenAI",
+      "kind": "embedding",
+      "url": "https://zurelay.com/models/text-embedding-3-small",
+      "context_window": 8192,
+      "input_modalities": [
+        "text"
+      ],
+      "capabilities": [
+        "embedding"
+      ],
+      "saving_percent": 50,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.01,
+        "output_per_1m": 0
+      },
+      "reference_price": {
+        "input_per_1m": 0.02,
+        "output_per_1m": 0
       }
     },
     {
