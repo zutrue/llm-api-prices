@@ -110,7 +110,7 @@ eleven-multilingual-v2,Eleven Multilingual v2,ElevenLabs,speech,,,,,,,,0,list,,h
 eleven-flash-v2.5,Eleven Flash v2.5,ElevenLabs,speech,,,,,,,,0,list,,https://zurelay.com/models/eleven-flash-v2.5,,,,,0.05,0.04,,,,,,text,speech,,
 gpt-6-luna-decisions,GPT-6 Luna Decisions,OpenAI,decision,0.064,0,0.1,0,,,,36,list,,https://zurelay.com/models/gpt-6-luna-decisions,,,,,,,,,,,,text|image,decision|image-input,,
 jev-1.14,Jev 1.14,TypeSafe,decision,0.051,0,0.042,0,,,,0,list,,https://zurelay.com/models/jev-1.14,,,,,,,,,,,,text,decision,,
-jev-1.16,Jev 1.16,TypeSafe,decision,0.041,0,0.021,0,,,,0,list,,https://zurelay.com/models/jev-1.16,,,,,,,,,,,,text,decision,,
+jev-1.16,Jev 1.16,TypeSafe,decision,0.041,0,0.042,0,,,,2,list,,https://zurelay.com/models/jev-1.16,,,,,,,,,,,,text,decision,,
 jev-1.13,Jev 1.13,TypeSafe,decision,0.051,0,0.042,0,,,,0,list,,https://zurelay.com/models/jev-1.13,,,,,,,,,,,,text,decision,,
 kimi-k2.6,Kimi K2.6,Moonshot AI,chat,0.3,1.3,0.95,4,,,,68,list,262144,https://zurelay.com/models/kimi-k2.6,0.05,,,,,,,,,,,text|image|video,text|image-input|video-input|reasoning|tools|structured-output|automatic-caching,,
 kimi-k2.5,Kimi K2.5,Moonshot AI,chat,0.2,0.95,0.6,3,,,,68,list,262144,https://zurelay.com/models/kimi-k2.5,0.035,,,,,,,,,,,text|image|video,text|image-input|video-input|reasoning|tools|structured-output|automatic-caching,,

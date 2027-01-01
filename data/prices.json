@@ -3655,14 +3655,14 @@
       "capabilities": [
         "decision"
       ],
-      "saving_percent": 0,
+      "saving_percent": 2,
       "compared_with": "list",
       "price": {
         "input_per_1m": 0.041,
         "output_per_1m": 0
       },
       "reference_price": {
-        "input_per_1m": 0.021,
+        "input_per_1m": 0.042,
         "output_per_1m": 0
       }
     },
