@@ -1,8 +1,8 @@
 # LLM API prices
 
-Live API prices for 127 AI models, from Claude, GPT and Gemini to DeepSeek, Qwen, Nano Banana and Seedance, with each lab's list price beside the price on [Zurelay](https://zurelay.com). Updated every day, as JSON and CSV, with a dated snapshot so the history builds up.
+Live API prices for 128 AI models, from Claude, GPT and Gemini to DeepSeek, Qwen, Nano Banana and Seedance, with each lab's list price beside the price on [Zurelay](https://zurelay.com). Updated every day, as JSON and CSV, with a dated snapshot so the history builds up.
 
-Last updated: **2027-01-01**
+Last updated: **2027-01-02**
 
 - [`data/prices.json`](data/prices.json): every model, with `price`, `reference_price` and `saving_percent`
 - [`data/prices.csv`](data/prices.csv): the same, one row per model, for spreadsheets
@@ -41,6 +41,7 @@ Per 1M input / output tokens, cheapest output first. List price is the lab's own
 | [DeepSeek V4.1 Flash 1017 Uncensored](https://zurelay.com/models/deepseek-v4.1-flash-1017-uncensored) | DeepSeek | $0.165 / $0.66 | $0.15 / $0.60 | 9% |
 | [DeepSeek V4 Pro 0813](https://zurelay.com/models/deepseek-v4-pro-0813) | DeepSeek | $1.32 / $3.96 | $0.23 / $0.62 | 84% |
 | [Step 5 Preview](https://zurelay.com/models/step-5-preview) | StepFun | $1.00 / $2.70 | $0.25 / $0.68 | 75% |
+| [Kimi K3.2 Flash](https://zurelay.com/models/kimi-k3.2-flash) | Moonshot AI | $0.30 / $1.20 | $0.21 / $0.84 | 30% |
 | [Gemma 4 Uncensored](https://zurelay.com/models/gemma-4-uncensored) | Google | $0.19 / $0.88 | $0.20 / $0.93 | 0% |
 | [Kimi K2.5](https://zurelay.com/models/kimi-k2.5) | Moonshot AI | $0.60 / $3.00 | $0.20 / $0.95 | 68% |
 | [Gemini 3.5 Flash-Lite](https://zurelay.com/models/gemini-3.5-flash-lite) | Google | $0.30 / $2.50 | $0.12 / $1.04 | 58% |
@@ -105,8 +106,8 @@ Per image, at the smallest size each model makes.
 | [GPT Image 2.5 Sunburst](https://zurelay.com/models/gpt-image-2.5-sunburst) | OpenAI | $0.0527 | $0.008 | 85% |
 | [GPT Image 2](https://zurelay.com/models/gpt-image-2) | OpenAI | $0.053 | $0.02 | 62% |
 | [Grok Imagine Image 2.0](https://zurelay.com/models/grok-imagine-image-2.0) | xAI | $0.06 | $0.045 | 25% |
-| [Muse Image 2](https://zurelay.com/models/muse-image-2) | Meta | $0.01 | $0.009 | 10% |
 | [FLUX 3 Image](https://zurelay.com/models/flux-3-image) | Black Forest Labs | $0.048 | $0.04 | 17% |
+| [Muse Image 2](https://zurelay.com/models/muse-image-2) | Meta | $0.01 | $0.009 | 10% |
 | [Seedream 5.5](https://zurelay.com/models/seedream-5.5) | ByteDance | $0.02 | $0.0175 | 12% |
 | [Wan 2.7 Image](https://zurelay.com/models/wan-2.7-image) | Alibaba | $0.03 | $0.026 | 13% |
 | [Wan 2.7 Image Pro](https://zurelay.com/models/wan-2.7-image-pro) | Alibaba | $0.075 | $0.065 | 13% |

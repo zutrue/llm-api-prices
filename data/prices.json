@@ -1804,6 +1804,39 @@
       }
     },
     {
+      "id": "kimi-k3.2-flash",
+      "name": "Kimi K3.2 Flash",
+      "lab": "Moonshot AI",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/kimi-k3.2-flash",
+      "context_window": 1048576,
+      "input_modalities": [
+        "text",
+        "image",
+        "video"
+      ],
+      "capabilities": [
+        "text",
+        "image-input",
+        "video-input",
+        "reasoning",
+        "tools",
+        "structured-output",
+        "automatic-caching"
+      ],
+      "saving_percent": 30,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.21,
+        "output_per_1m": 0.84,
+        "cached_input_per_1m": 0.0042
+      },
+      "reference_price": {
+        "input_per_1m": 0.3,
+        "output_per_1m": 1.2
+      }
+    },
+    {
       "id": "kimi-k3.1-pro",
       "name": "Kimi K3.1 Pro",
       "lab": "Moonshot AI",
@@ -1965,41 +1998,6 @@
       }
     },
     {
-      "id": "qwen3.8-flash",
-      "name": "Qwen 3.8 Flash",
-      "lab": "Alibaba",
-      "kind": "chat",
-      "url": "https://zurelay.com/models/qwen3.8-flash",
-      "context_window": 1000000,
-      "input_modalities": [
-        "text",
-        "image",
-        "file",
-        "video"
-      ],
-      "capabilities": [
-        "text",
-        "image-input",
-        "file-input",
-        "video-input",
-        "reasoning",
-        "tools",
-        "structured-output",
-        "automatic-caching"
-      ],
-      "saving_percent": 53,
-      "compared_with": "list",
-      "price": {
-        "input_per_1m": 0.07,
-        "output_per_1m": 0.22,
-        "cached_input_per_1m": 0.007
-      },
-      "reference_price": {
-        "input_per_1m": 0.15,
-        "output_per_1m": 0.47
-      }
-    },
-    {
       "id": "minimax-m4",
       "name": "MiniMax M4",
       "lab": "MiniMax",
@@ -2031,34 +2029,34 @@
       }
     },
     {
-      "id": "qwen3.8-omni-flash",
-      "name": "Qwen 3.8 Omni Flash",
+      "id": "qwen3.8-flash",
+      "name": "Qwen 3.8 Flash",
       "lab": "Alibaba",
       "kind": "chat",
-      "url": "https://zurelay.com/models/qwen3.8-omni-flash",
+      "url": "https://zurelay.com/models/qwen3.8-flash",
       "context_window": 1000000,
       "input_modalities": [
         "text",
         "image",
-        "audio",
+        "file",
         "video"
       ],
       "capabilities": [
         "text",
         "image-input",
-        "audio-input",
+        "file-input",
         "video-input",
         "reasoning",
         "tools",
         "structured-output",
         "automatic-caching"
       ],
-      "saving_percent": 0,
+      "saving_percent": 53,
       "compared_with": "list",
       "price": {
-        "input_per_1m": 0.15,
-        "output_per_1m": 0.47,
-        "cached_input_per_1m": 0.016
+        "input_per_1m": 0.07,
+        "output_per_1m": 0.22,
+        "cached_input_per_1m": 0.007
       },
       "reference_price": {
         "input_per_1m": 0.15,
@@ -2096,6 +2094,41 @@
       "reference_price": {
         "input_per_1m": 0.15,
         "output_per_1m": 0.6
+      }
+    },
+    {
+      "id": "qwen3.8-omni-flash",
+      "name": "Qwen 3.8 Omni Flash",
+      "lab": "Alibaba",
+      "kind": "chat",
+      "url": "https://zurelay.com/models/qwen3.8-omni-flash",
+      "context_window": 1000000,
+      "input_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "capabilities": [
+        "text",
+        "image-input",
+        "audio-input",
+        "video-input",
+        "reasoning",
+        "tools",
+        "structured-output",
+        "automatic-caching"
+      ],
+      "saving_percent": 0,
+      "compared_with": "list",
+      "price": {
+        "input_per_1m": 0.15,
+        "output_per_1m": 0.47,
+        "cached_input_per_1m": 0.016
+      },
+      "reference_price": {
+        "input_per_1m": 0.15,
+        "output_per_1m": 0.47
       }
     },
     {
@@ -2449,36 +2482,6 @@
       }
     },
     {
-      "id": "muse-image-2",
-      "name": "Muse Image 2",
-      "lab": "Meta",
-      "kind": "image",
-      "url": "https://zurelay.com/models/muse-image-2",
-      "context_window": null,
-      "input_modalities": [
-        "text",
-        "image"
-      ],
-      "capabilities": [
-        "image",
-        "image-input"
-      ],
-      "saving_percent": 10,
-      "compared_with": "list",
-      "price": {
-        "per_image": 0.009,
-        "per_image_by_size": {
-          "any": 0.009
-        }
-      },
-      "reference_price": {
-        "per_image": 0.01,
-        "per_image_by_size": {
-          "1K": 0.01
-        }
-      }
-    },
-    {
       "id": "flux-3-image",
       "name": "FLUX 3 Image",
       "lab": "Black Forest Labs",
@@ -2507,6 +2510,36 @@
           "1K": 0.048,
           "2K": 0.1,
           "4K": 0.607
+        }
+      }
+    },
+    {
+      "id": "muse-image-2",
+      "name": "Muse Image 2",
+      "lab": "Meta",
+      "kind": "image",
+      "url": "https://zurelay.com/models/muse-image-2",
+      "context_window": null,
+      "input_modalities": [
+        "text",
+        "image"
+      ],
+      "capabilities": [
+        "image",
+        "image-input"
+      ],
+      "saving_percent": 10,
+      "compared_with": "list",
+      "price": {
+        "per_image": 0.009,
+        "per_image_by_size": {
+          "any": 0.009
+        }
+      },
+      "reference_price": {
+        "per_image": 0.01,
+        "per_image_by_size": {
+          "1K": 0.01
         }
       }
     },
